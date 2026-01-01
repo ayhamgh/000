@@ -1,0 +1,10 @@
+
+{
+  "name": "ARKAN Team Collaboration",
+  "description": "A comprehensive team communication and task management application for the ARKAN team, featuring real-time chats, media sharing, and task scheduling with AI assistance.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
